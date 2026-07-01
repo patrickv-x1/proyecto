@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro Académico | Proyecto Web</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- Requisito 1: Estructura de página con header, nav, main, formulario y footer -->
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1 id="titulo-app">Registro Académico</h1>
+        <p class="subtitle">Gestión de inscripciones con validaciones, DOM y LocalStorage.</p>
+      </div>
+      <button id="toggle-theme" class="btn btn-secondary" type="button">Cambiar tema</button>
+    </div>
+  </header>
+
+  <nav class="nav-bar">
+    <div class="container nav-links">
+      <a href="#registro">Registro</a>
+      <a href="#lista">Lista</a>
+      <a href="#informacion">Información</a>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <section class="hero" id="informacion">
+      <div class="hero-text">
+        <h2>Aplicación académica de registro</h2>
+        <p>Agrega estudiantes, valida los datos y observa cómo se conservan los registros en tu navegador con LocalStorage.</p>
+      </div>
+      <div class="hero-card" id="contador-tarjetas">
+        <span class="tag">Registros guardados</span>
+        <strong id="contador-registros">0</strong>
+      </div>
+    </section>
+
+    <section class="card-panel" id="registro">
+      <h3>Formulario de inscripción</h3>
+      <form id="form-registro" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Ingresa tu nombre" required>
+            <small class="error-message" id="error-nombre"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" placeholder="correo@ejemplo.com" required>
+            <small class="error-message" id="error-correo"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="contrasena">Contraseña</label>
+            <input id="contrasena" name="contrasena" type="password" placeholder="Mínimo 8 caracteres" required>
+            <small class="error-message" id="error-contrasena"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmar">Confirmar contraseña</label>
+            <input id="confirmar" name="confirmar" type="password" placeholder="Repite la contraseña" required>
+            <small class="error-message" id="error-confirmar"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="edad">Edad</label>
+            <input id="edad" name="edad" type="number" min="16" placeholder="Edad mínima 16" required>
+            <small class="error-message" id="error-edad"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="programa">Programa académico</label>
+            <select id="programa" name="programa" required>
+              <option value="">Selecciona una opción</option>
+              <option value="desarrollo">Desarrollo Web</option>
+              <option value="diseno">Diseño UX/UI</option>
+              <option value="datos">Ciencia de Datos</option>
+            </select>
+            <small class="error-message" id="error-programa"></small>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Guardar registro</button>
+          <button type="button" id="btn-limpiar" class="btn btn-secondary">Limpiar formulario</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card-panel" id="lista">
+      <div class="section-header">
+        <h3>Registros almacenados</h3>
+        <p>Los datos ingresados se guardan en LocalStorage y se muestran en tarjetas dinámicas.</p>
+      </div>
+      <div id="lista-registros" class="cards-grid" aria-live="polite"></div>
+      <div class="empty-state" id="mensaje-vacio">Aún no hay registros guardados.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Proyecto académico sin frameworks · HTML, CSS y JavaScript puro.</p>
+      <p>&copy; 2026 Registro Académico</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
