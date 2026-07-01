@@ -77,6 +77,7 @@ programaSelect.addEventListener('change', () => validarCampo('programa'));
 btnLimpiar.addEventListener('click', () => {
   formRegistro.reset();
   limpiarMensajes();
+  nombreInput.focus();
 });
 
 toggleThemeBtn.addEventListener('click', () => {
