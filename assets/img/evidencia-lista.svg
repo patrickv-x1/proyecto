@@ -1,0 +1,23 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="24" fill="#f8fafc"/>
+  <rect x="40" y="40" width="1120" height="680" rx="24" fill="white" stroke="#dbeafe" stroke-width="2"/>
+  <rect x="60" y="70" width="1080" height="72" rx="18" fill="#eff6ff"/>
+  <text x="90" y="115" font-family="Segoe UI, Arial" font-size="30" font-weight="700" fill="#1d4ed8">Registros almacenados</text>
+  <rect x="90" y="175" width="280" height="92" rx="18" fill="#dcfce7"/>
+  <text x="120" y="220" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#166534">2 registros</text>
+  <text x="120" y="248" font-family="Segoe UI, Arial" font-size="15" fill="#4b5563">Guardados en LocalStorage</text>
+  <rect x="90" y="300" width="1000" height="350" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="120" y="332" width="300" height="140" rx="18" fill="#f8fafc" stroke="#dbeafe"/>
+  <text x="140" y="372" font-family="Segoe UI, Arial" font-size="20" font-weight="700" fill="#0f172a">Ana López</text>
+  <rect x="140" y="392" width="90" height="28" rx="14" fill="#dbeafe"/>
+  <text x="154" y="410" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#1d4ed8">Desarrollo</text>
+  <text x="140" y="442" font-family="Segoe UI, Arial" font-size="15" fill="#475569">ana@correo.com</text>
+  <rect x="450" y="332" width="300" height="140" rx="18" fill="#f8fafc" stroke="#dbeafe"/>
+  <text x="470" y="372" font-family="Segoe UI, Arial" font-size="20" font-weight="700" fill="#0f172a">Carlos Ruiz</text>
+  <rect x="470" y="392" width="95" height="28" rx="14" fill="#dcfce7"/>
+  <text x="486" y="410" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#166534">Datos</text>
+  <text x="470" y="442" font-family="Segoe UI, Arial" font-size="15" fill="#475569">carlos@correo.com</text>
+  <rect x="780" y="332" width="280" height="140" rx="18" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="800" y="372" font-family="Segoe UI, Arial" font-size="20" font-weight="700" fill="#0f172a">Eliminar</text>
+  <text x="800" y="410" font-family="Segoe UI, Arial" font-size="15" fill="#9a2c00">Botón de acción dinámico</text>
+</svg>
